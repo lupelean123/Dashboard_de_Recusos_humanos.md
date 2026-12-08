@@ -119,7 +119,6 @@ La tasa de rotación de los últimos 12 meses cerrados (octubre 2025 – septiem
   | Despido disciplinario | 17 |
   | Jubilación | 5 |
 
-- **Bajas tempranas:** casi la mitad de las salidas ocurren durante el primer año: **184 bajas con ≤ 1 año (47,3 %)**, de las cuales 123 ocurren en los primeros 6 meses (31,6 %) y 45 corresponden a no superación del periodo de prueba. Las salidas de 1-3 años suman 100 y las de más de 3 años, 105.
 
 
 ---
