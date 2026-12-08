@@ -39,10 +39,8 @@ cierre de cada año.
 
 
 
-# Solaris Energía Solar · Preguntas de negocio (Fase 1)
+# Solaris Energía Solar · Preguntas de negocio
 
-> Cómo el dashboard de Power BI responde las 6 preguntas de negocio.
-> Datos del modelo Power BI con corte a octubre de 2026. Alcance: **«¿Quiénes somos y quién se va?»**
 
 ## KPIs principales
 
