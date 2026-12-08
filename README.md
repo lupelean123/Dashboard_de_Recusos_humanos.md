@@ -98,7 +98,7 @@ La tasa de rotación de los últimos 12 meses cerrados (octubre 2025 – septiem
 
 - **Por zona:** la rotación se concentra en Zona Centro (32,8 % · 14 bajas) y Zona Sur (23,3 % · 8 bajas), muy por encima de Corporativo (8,9 %), Zona Este (7,7 %) y Zona Norte (4,8 %).
 - **Por departamento:** destacan Ingeniería y Proyectos (21,8 % · 9 bajas) e Instalación y Mantenimiento (20,8 % · 16 bajas), seguidos de Tecnología (16,7 %), Administración y Finanzas (8,8 %) y Comercial (4,9 %).
-- **Por puesto (12M):** entre los puestos con mayor dotación sobresalen Ingeniero/a de Diseño FV Junior (37,3 % · 6 bajas), Oficial de 1.ª Instalador/a (29,5 % · 7 bajas) y Técnico/a de Mantenimiento (28,6 % · 4 bajas).
+- **Por puesto (últimos 12M):** entre los puestos con mayor rotación sobresalen el responsable de contabilidad (52,2%), Desarrollador/a de Software junio (39,3%) y Ingeniero/a de Diseño FV Junior (37,3 %)
 
 
 ---
