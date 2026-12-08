@@ -46,7 +46,7 @@ cierre de cada año.
 | 5 | ¿Por qué se desvinculan las personas? ¿Qué motivos de baja se registran, qué proporción corresponde a bajas voluntarias e involuntarias y cuántas ocurren durante el período de prueba o el primer año? | Motivos y características de las bajas. |
 
 
-Para verificar las respuestas a las preguntas de negocio, se recomienda usar los archivos subidos a la carpeta de "Recursos". Ahí se encontrará todo el material usado para realizar este informe y el Dashboard incluido. Si por "x" motivo no se puede visualizar el Dashboard, también están adjunto algunas capturas de la misma para poder chequear los números y ver el análisis.
+Nota:  Para verificar las respuestas a las preguntas de negocio, se recomienda usar los archivos subidos a la carpeta de "Recursos". Ahí se encontrará todo el material usado para realizar este informe y el Dashboard incluido. Si por "x" motivo no se puede visualizar el Dashboard, también están adjunto algunas capturas de la misma para poder chequear los números y ver el análisis.
 
 
 # Solaris Energía Solar · Preguntas de negocio
