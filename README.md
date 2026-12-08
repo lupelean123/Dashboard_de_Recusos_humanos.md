@@ -1,5 +1,9 @@
 # Dashboard_de_Recusos_humanos.md
-Dashboard de una empresa ficticia perteneciente a Solaris Energía Solar. Donde se desarrolla y evalúa un dashboard en base a preguntas de negocio que se requieren responder 
+Dashboard de una empresa ficticia perteneciente a Solaris Energía Solar. Donde se desarrolla y evalúa un dashboard en base a preguntas de negocio (asociado a Recursos humanos de la empresa) que se requieren responder.
+
+
+
+(insertar problema de negocio acá)
 
 
 
