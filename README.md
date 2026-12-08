@@ -1,9 +1,41 @@
 # Dashboard_de_Recusos_humanos.md
 Dashboard de una empresa ficticia perteneciente a Solaris Energía Solar. Donde se desarrolla y evalúa un dashboard en base a preguntas de negocio (asociado a Recursos humanos de la empresa) que se requieren responder.
 
+En este proyecto se trabajará como analista de datos para Solaris Energía Solar, una empresa española
+dedicada al diseño, instalación y mantenimiento de instalaciones fotovoltaicas de autoconsumo para
+hogares, comercios e industria.
+El objetivo de esta primera etapa es construir en Power BI un reporte de Recursos Humanos que
+permita conocer quiénes integran la organización, cómo se distribuye la plantilla, cómo ha
+evolucionado desde 2010 y cuáles son las características de las bajas de personal.
+
+La responsable de Personas, Valeria Montes Rivas, debe presentar al comité de dirección un diagnóstico
+de la plantilla antes de cerrar el plan de 2027. Para ello necesita información consistente, actualizada y
+accesible sobre la composición y evolución del personal.
+Hasta el momento, las consultas de los directivos se resuelven mediante archivos Excel preparados de
+forma individual: se exportan datos del sistema de Recursos Humanos, se aplican filtros y se copian
+resultados en presentaciones. Este procedimiento demanda tiempo, puede generar diferencias entre
+informes y no ofrece una visión integrada de la organización.
+El problema de negocio consiste, por tanto, en la ausencia de una visión única y confiable de la plantilla
+y de sus movimientos. La dirección necesita identificar cómo está conformada la organización, cómo ha
+cambiado a lo largo del tiempo y qué patrones se observan en las desvinculaciones.
+
+Objetivo general:
+
+Desarrollar un reporte ejecutivo en Power BI que proporcione una visión integrada de la plantilla de
+Solaris Energía Solar, su composición, su evolución histórica y las bajas de personal, facilitando el
+diagnóstico y la toma de decisiones de la dirección.
+
+Objetivos específicos:
+
+• Describir la plantilla actual según sus principales características personales, laborales y organizativas.
+• Analizar la evolución anual de la dotación desde 2010, considerando las altas, las bajas y la plantilla al
+cierre de cada año.
+• Identificar las áreas, zonas y puestos en los que la rotación presenta mayor incidencia.
+• Caracterizar las bajas según su motivo, tipo y momento de ocurrencia.
 
 
-(insertar problema de negocio acá)
+
+(insertar preguntas acá)
 
 
 
