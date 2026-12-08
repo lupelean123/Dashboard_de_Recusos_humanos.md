@@ -39,8 +39,6 @@ La empresa cuenta con **208 personas activas** (sobre 597 registros históricos 
 - **Por zona y ciudad:** Corporativo agrupa 70 personas, Zona Centro 42, Zona Este 40, Zona Sur 35 y Zona Norte 21. Por ciudad destacan Madrid (110), Barcelona (36), Sevilla (34) y Bilbao (16), con presencia puntual de 1-2 personas en otras 11 ciudades.
 - **Por puesto:** los puestos más numerosos son Oficial de 2.ª Instalador/a (34), Oficial de 1.ª Instalador/a (22), Auxiliar Administrativo/a (15), Ingeniero/a de Diseño FV Junior (15) y Técnico/a de Legalizaciones (13).
 
-**Cómo se ve en el dashboard:** barras horizontales por Departamento, selector Zona/Ciudad y Top 10 Puestos en la página *Plantilla*, más tarjetas KPI en *Resumen ejecutivo*.
-**Medidas PBI:** `[Personas en plantilla]`, `[Empleados activos]`
 
 ---
 
@@ -73,8 +71,6 @@ La empresa cuenta con **208 personas activas** (sobre 597 registros históricos 
   - Jornada: Completa 198 (95,2 %), Parcial 10.
   - Modalidad: Presencial 129 (62,0 %), Híbrida 67, Teletrabajo 12.
 
-**Cómo se ve en el dashboard:** gráfico de anillos (Género), columnas agrupadas (Edad y Antigüedad) y barras 100 % apiladas (Contrato, Jornada y Modalidad).
-**Medidas PBI:** `[% Plantilla mujer]`, `[Edad media]`, `[Antiguedad media]`
 
 ---
 
@@ -91,7 +87,6 @@ El gráfico combinado muestra con claridad las 5 etapas descritas en el caso:
 | Pandemia | 2020–2021 | Contracción en 2020 (20 altas vs 38 bajas → cierre en 164) y mínima contratación en 2021 (19 altas, 23 bajas → cierre en 160). |
 | Recuperación | 2022–2026 | Saldo neto positivo sostenido (167 → 174 → 181 → 198 → 208 en octubre de 2026), pese a un pico de 47 bajas en 2023 compensado por 54 altas. |
 
-**Cómo se ve en el dashboard:** gráfico combinado de columnas agrupadas (`[Altas]`, `[Bajas]`) y línea (`[Personas en plantilla]`) con eje `Calendario[Año]` en *Resumen* y *Altas y bajas*.
 
 ---
 
@@ -105,8 +100,6 @@ La tasa de rotación de los últimos 12 meses cerrados (octubre 2025 – septiem
 - **Por departamento:** destacan Ingeniería y Proyectos (21,8 % · 9 bajas) e Instalación y Mantenimiento (20,8 % · 16 bajas), seguidos de Tecnología (16,7 %), Administración y Finanzas (8,8 %) y Comercial (4,9 %).
 - **Por puesto (12M):** entre los puestos con mayor dotación sobresalen Ingeniero/a de Diseño FV Junior (37,3 % · 6 bajas), Oficial de 1.ª Instalador/a (29,5 % · 7 bajas) y Técnico/a de Mantenimiento (28,6 % · 4 bajas).
 
-**Cómo se ve en el dashboard:** barras horizontales con línea de referencia del promedio global y selector rápido Departamento / Zona / Top Puestos, más gráfico de línea histórica 2010–2026.
-**Medidas PBI:** `[Rotación últimos 12 meses]`, `[Rotación]`, `[Variación rotación vs año anterior (pp)]`
 
 ---
 
@@ -128,8 +121,6 @@ La tasa de rotación de los últimos 12 meses cerrados (octubre 2025 – septiem
 
 - **Bajas tempranas:** casi la mitad de las salidas ocurren durante el primer año: **184 bajas con ≤ 1 año (47,3 %)**, de las cuales 123 ocurren en los primeros 6 meses (31,6 %) y 45 corresponden a no superación del periodo de prueba. Las salidas de 1-3 años suman 100 y las de más de 3 años, 105.
 
-**Cómo se ve en el dashboard:** barra apilada de `Tipo Baja`, barras horizontales de `Motivo Baja` y gráfico de columnas por tramo de antigüedad al salir (`Antiguedad 2`).
-**Medidas PBI:** `[Bajas]`, `[Bajas voluntarias]`, `[% Bajas voluntarias]`
 
 ---
 
