@@ -22,7 +22,6 @@ Dashboard de una empresa ficticia perteneciente a Solaris Energía Solar. Donde 
 3. [¿Cómo ha evolucionado la plantilla desde 2010?](#p3-cómo-ha-evolucionado-la-plantilla-año-a-año-desde-2010-altas-bajas-y-cierre)
 4. [¿Cuál es la tasa de rotación y dónde es más elevada?](#p4-cuál-es-la-tasa-de-rotación-y-en-qué-áreas-zonas-y-puestos-es-más-elevada)
 5. [¿Por qué se desvinculan las personas?](#p5-por-qué-se-desvinculan-las-personas-motivos-tipo-y-bajas-tempranas)
-6. [¿Cómo está organizada la empresa?](#p6-cómo-está-organizada-la-empresa-quién-reporta-a-quién-y-personas-a-cargo)
 
 ---
 
@@ -130,38 +129,3 @@ La tasa de rotación de los últimos 12 meses cerrados (octubre 2025 – septiem
 
 ---
 
-## P6. ¿Cómo está organizada la empresa (quién reporta a quién y personas a cargo)?
-
-*Página 4 · Organización*
-
-- **Estructura jerárquica:** la plantilla activa (208) se distribuye en 5 niveles:
-
-  | Nivel | Personas |
-  |---|---:|
-  | Alta Dirección | 7 |
-  | Dirección | 6 |
-  | Mando Intermedio | 21 |
-  | Senior | 81 |
-  | Junior | 93 |
-
-  La Alta Dirección está liderada por la CEO Eva María Ramos Lozano, que reporta al Consejo de Administración.
-
-- **Responsables y tamaño de equipos:** hay 34 responsables con reporte activo directo (33 empleados internos + Consejo), con un promedio de **6,3 personas a cargo**. Los equipos directos más numerosos los lideran Juan Carlos Sánchez Martínez (18 activos), Adrián Díaz Delgado (14), Isabel Lozano Ramírez (12), Eva García Fernández (10) y Mercedes Delgado Alonso (10).
-
-**Cómo se ve en el dashboard:** organigrama interactivo expandible/buscable + barras por Nivel + tabla clicable de responsables con detalle de reportes directos.
-**Campos PBI:** `Empleados[Jefe]`, `[Nivel]`, `[Empleados activos]`
-
----
-
-## Mapa rápido de implementación en Power BI
-
-| Pregunta de negocio | Página del reporte | Visual recomendado | Medidas / campos clave |
-|---|---|---|---|
-| P1. Dotación y distribución | Resumen / Plantilla | Tarjetas KPI + barras horizontales + mapa/ubicaciones | `[Empleados activos]`, `Departamento`, `Ubicaciones`, `Posición` (Top 10) |
-| P2. Perfil demográfico y laboral | Plantilla | Anillo + columnas agrupadas + barras 100 % apiladas | `[% Plantilla mujer]`, `[Edad media]`, `[Antiguedad media]`, `Ptro Categorías` |
-| P3. Evolución 2010–2026 | Resumen / Altas y bajas | Columnas agrupadas y líneas | `Calendario[Año]`, `[Altas]`, `[Bajas]`, `[Personas en plantilla]` |
-| P4. Rotación por área, zona y puesto | Resumen / Altas y bajas | Línea temporal + barras con línea constante de promedio | `[Rotación]`, `[Rotación últimos 12 meses]`, `[Variación rotación vs año anterior (pp)]` |
-| P5. Motivos, tipo y bajas tempranas | Altas y bajas | Anillo + barras horizontales + columnas por tramo | `Tipo Baja`, `Motivo Baja`, `[% Bajas voluntarias]`, tramo de `Antiguedad 2` |
-| P6. Estructura jerárquica | Organización | Matriz expandible (`PATH`) + tabla de responsables | `Jefe`, `Nombre Empleado`, `Nivel`, `[Empleados activos]` |
-
-> **Nota sobre el alcance (Fase 1):** según la sección 3.3 del documento funcional, las tablas y medidas de **Salarios** y **Evaluaciones** que ya figuran en el modelo de Power BI quedan excluidas de esta primera fase y reservadas para etapas posteriores.
