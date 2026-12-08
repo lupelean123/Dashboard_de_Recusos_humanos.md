@@ -19,13 +19,13 @@ El problema de negocio consiste, por tanto, en la ausencia de una visión única
 y de sus movimientos. La dirección necesita identificar cómo está conformada la organización, cómo ha
 cambiado a lo largo del tiempo y qué patrones se observan en las desvinculaciones.
 
-Objetivo general:
+#### Objetivo general:
 
 Desarrollar un reporte ejecutivo en Power BI que proporcione una visión integrada de la plantilla de
 Solaris Energía Solar, su composición, su evolución histórica y las bajas de personal, facilitando el
 diagnóstico y la toma de decisiones de la dirección.
 
-Objetivos específicos:
+#### Objetivos específicos:
 
 • Describir la plantilla actual según sus principales características personales, laborales y organizativas.
 • Analizar la evolución anual de la dotación desde 2010, considerando las altas, las bajas y la plantilla al
@@ -35,8 +35,15 @@ cierre de cada año.
 
 
 
-(insertar preguntas acá)
+## 3.1. Preguntas de negocio
 
+| N.º | Pregunta que debe responder el reporte | Dimensión del análisis |
+|:---:|---|---|
+| 1 | ¿Cuántas personas trabajan actualmente en la empresa y cómo se distribuyen por zona, ciudad, departamento y puesto? | Dotación y distribución organizativa. |
+| 2 | ¿Cómo se caracteriza la plantilla en términos de género, edad, antigüedad, tipo de contrato, jornada y modalidad de trabajo? | Perfil demográfico y laboral. |
+| 3 | ¿Cómo ha evolucionado la plantilla año a año desde 2010? ¿Cuáles fueron las altas, las bajas y la dotación al cierre de cada año? | Evolución temporal y movimientos. |
+| 4 | ¿Cuál es la tasa de rotación y en qué áreas, zonas y puestos es más elevada? | Rotación y segmentación. |
+| 5 | ¿Por qué se desvinculan las personas? ¿Qué motivos de baja se registran, qué proporción corresponde a bajas voluntarias e involuntarias y cuántas ocurren durante el período de prueba o el primer año? | Motivos y características de las bajas. |
 
 
 # Solaris Energía Solar · Preguntas de negocio
