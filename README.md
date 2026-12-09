@@ -43,7 +43,7 @@ para poder chequear los números y ver el análisis.
 ```
 
 
-## Preguntas de negocio
+## Preguntas de negocio - Solaris Energía Solar
 
 | N.º | Pregunta que debe responder el reporte | Dimensión del análisis |
 |:---:|---|---|
@@ -54,8 +54,6 @@ para poder chequear los números y ver el análisis.
 | 5 | ¿Por qué se desvinculan las personas? ¿Qué motivos de baja se registran, qué proporción corresponde a bajas voluntarias e involuntarias y cuántas ocurren durante el período de prueba o el primer año? | Motivos y características de las bajas. |
 
 
-
-# Solaris Energía Solar · Preguntas de negocio
 
 
 ## KPIs principales
