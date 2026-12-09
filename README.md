@@ -33,6 +33,14 @@ cierre de cada año.
 • Identificar las áreas, zonas y puestos en los que la rotación presenta mayor incidencia.
 • Caracterizar las bajas según su motivo, tipo y momento de ocurrencia.
 
+```
+
+Nota:  Para verificar las respuestas a las preguntas de negocio, se recomienda usar los archivos subidos a la carpeta
+de "Recursos". Ahí se encontrará todo el material usado para realizar este informe y el Dashboard incluido.
+Si por "x" motivo no se puede visualizar el Dashboard, también están adjunto algunas capturas de la misma
+para poder chequear los números y ver el análisis.
+
+```
 
 
 ## Preguntas de negocio
@@ -45,8 +53,6 @@ cierre de cada año.
 | 4 | ¿Cuál es la tasa de rotación y en qué áreas, zonas y puestos es más elevada? | Rotación y segmentación. |
 | 5 | ¿Por qué se desvinculan las personas? ¿Qué motivos de baja se registran, qué proporción corresponde a bajas voluntarias e involuntarias y cuántas ocurren durante el período de prueba o el primer año? | Motivos y características de las bajas. |
 
-
-Nota:  Para verificar las respuestas a las preguntas de negocio, se recomienda usar los archivos subidos a la carpeta de "Recursos". Ahí se encontrará todo el material usado para realizar este informe y el Dashboard incluido. Si por "x" motivo no se puede visualizar el Dashboard, también están adjunto algunas capturas de la misma para poder chequear los números y ver el análisis.
 
 
 # Solaris Energía Solar · Preguntas de negocio
