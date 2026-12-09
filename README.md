@@ -35,7 +35,7 @@ cierre de cada año.
 
 
 
-## 3.1. Preguntas de negocio
+## Preguntas de negocio
 
 | N.º | Pregunta que debe responder el reporte | Dimensión del análisis |
 |:---:|---|---|
